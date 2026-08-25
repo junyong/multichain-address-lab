@@ -4,6 +4,7 @@
 	import { page } from '$app/state';
 	import {
 		ArrowLeftRight,
+		Binary,
 		FlaskConical,
 		LayoutDashboard,
 		ScanSearch,
@@ -18,7 +19,8 @@
 		{ label: '홈', href: `${base}/`, routeId: '/', icon: LayoutDashboard },
 		{ label: '잔액 조회', href: `${base}/balance/`, routeId: '/balance', icon: ScanSearch },
 		{ label: 'HD 파생', href: `${base}/derive/`, routeId: '/derive', icon: FlaskConical },
-		{ label: '주소 변환', href: `${base}/convert/`, routeId: '/convert', icon: ArrowLeftRight }
+		{ label: '주소 변환', href: `${base}/convert/`, routeId: '/convert', icon: ArrowLeftRight },
+		{ label: '수량 변환', href: `${base}/units/`, routeId: '/units', icon: Binary }
 	];
 </script>
 

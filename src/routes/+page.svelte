@@ -4,6 +4,7 @@
 		Activity,
 		ArrowLeftRight,
 		ArrowUpRight,
+		Binary,
 		KeyRound,
 		ShieldCheck,
 		Wifi
@@ -70,6 +71,23 @@
 				</Card.Header>
 				<Card.Footer class="widget-footer">
 					<span><ShieldCheck /> Local conversion</span>
+					<Badge variant="secondary">OFFLINE</Badge>
+				</Card.Footer>
+			</Card.Root>
+		</a>
+
+		<a class="widget-link" href={`${base}/units/`} data-sveltekit-reload>
+			<Card.Root class="menu-widget derive-widget">
+				<Card.Header>
+					<div class="widget-topline">
+						<div class="widget-icon"><Binary /></div>
+						<ArrowUpRight class="widget-arrow" />
+					</div>
+					<Card.Title>수량 변환</Card.Title>
+					<Card.Description>토큰 단위 ↔ wei · 1 ↔ 1e18</Card.Description>
+				</Card.Header>
+				<Card.Footer class="widget-footer">
+					<span><ShieldCheck /> BigInt precision</span>
 					<Badge variant="secondary">OFFLINE</Badge>
 				</Card.Footer>
 			</Card.Root>
